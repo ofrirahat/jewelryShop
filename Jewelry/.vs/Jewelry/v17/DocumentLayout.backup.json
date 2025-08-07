@@ -1,0 +1,333 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\properties\\publishprofiles\\folderprofile.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\properties\\publishprofiles\\folderprofile.pubxml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\dal\\dbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\dal\\dbservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\controllers\\uploadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|c:\\users\\user\\documents\\github\\jewelryshop\\jewelry\\jewelry\\jewelry.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA80B5A7-0A08-4C65-88E5-2D36DFB7D898}|Jewelry\\Jewelry.csproj|solutionrelative:jewelry\\jewelry.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Jewelry.csproj.nuget.dgspec.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json",
+              "RelativeDocumentMoniker": "Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json",
+              "RelativeToolTip": "Jewelry\\obj\\Jewelry.csproj.nuget.dgspec.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T08:50:14.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Jewelry\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\WeatherForecast.cs",
+              "RelativeToolTip": "Jewelry\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T08:49:41.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FolderProfile.pubxml",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "RelativeDocumentMoniker": "Jewelry\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "RelativeToolTip": "Jewelry\\Properties\\PublishProfiles\\FolderProfile.pubxml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-08-06T08:48:50.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Jewelry\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Jewelry\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-06T08:48:23.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Jewelry\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\appsettings.Development.json",
+              "RelativeToolTip": "Jewelry\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T07:36:56.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Program.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Program.cs",
+              "RelativeToolTip": "Jewelry\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:17:12.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\User.cs",
+              "RelativeToolTip": "Jewelry\\Models\\User.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wB0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:30:11.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\Order.cs",
+              "RelativeToolTip": "Jewelry\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:43:20.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Jewelry\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:45:36.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\appsettings.json",
+              "RelativeDocumentMoniker": "Jewelry\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\appsettings.json",
+              "RelativeToolTip": "Jewelry\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T07:36:30.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DBservices.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\DAL\\DBservices.cs",
+              "RelativeDocumentMoniker": "Jewelry\\DAL\\DBservices.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\DAL\\DBservices.cs",
+              "RelativeToolTip": "Jewelry\\DAL\\DBservices.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswDcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:32:47.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\Product.cs",
+              "RelativeToolTip": "Jewelry\\Models\\Product.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:30:36.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Jewelry\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:43:35.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Models\\CartItem.cs",
+              "RelativeToolTip": "Jewelry\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T08:29:42.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Jewelry\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T08:31:33.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Jewelry\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:37:46.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UploadController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\UploadController.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Controllers\\UploadController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\UploadController.cs",
+              "RelativeToolTip": "Jewelry\\Controllers\\UploadController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAcwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T08:21:17.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Jewelry\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Jewelry\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T07:38:02.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Jewelry.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Jewelry.csproj",
+              "RelativeDocumentMoniker": "Jewelry\\Jewelry.csproj",
+              "ToolTip": "C:\\Users\\User\\Documents\\GitHub\\JewelryShop\\Jewelry\\Jewelry\\Jewelry.csproj",
+              "RelativeToolTip": "Jewelry\\Jewelry.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T07:29:48.234Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
